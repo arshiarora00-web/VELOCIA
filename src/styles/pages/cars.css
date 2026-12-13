@@ -1,0 +1,209 @@
+
+
+    /* ALL CARS PAGE */
+
+    .cars-page-hero {
+        min-height: 330px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 80px 20px;
+
+        background: linear-gradient(
+            rgba(10, 10, 10, 0.65),
+            rgba(10, 10, 10, 0.85)
+        ),
+        url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1600&q=80");
+
+        background-size: cover;
+        background-position: center;
+    }
+
+
+    .cars-page-hero-content {
+        max-width: 700px;
+    }
+
+
+    .cars-page-hero-content > p:first-child {
+        color: #c9a227;
+        letter-spacing: 3px;
+        font-size: 13px;
+        font-weight: bold;
+    }
+
+
+    .cars-page-hero-content h1 {
+        color: white;
+        font-size: 48px;
+        margin: 15px 0;
+    }
+
+
+    .cars-page-hero-content h1 span {
+        color: #c9a227;
+    }
+
+
+    .cars-page-hero-content > p:last-child {
+        color: #dddddd;
+        line-height: 1.7;
+        font-size: 16px;
+    }
+
+
+    /* ALL CARS SECTION */
+
+    .all-cars-section {
+        padding: 80px 7%;
+    }
+
+
+    .section-title {
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+
+    .all-cars-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 25px;
+    }
+
+
+    /* CAR CARD */
+
+    .all-car-card {
+        overflow: hidden;
+        border-radius: 10px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        transition: 0.3s;
+    }
+
+
+    .all-car-card:hover {
+        transform: translateY(-8px);
+    }
+
+
+    .all-car-card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        display: block;
+    }
+
+
+    .all-car-info {
+        padding: 20px;
+    }
+
+
+    .car-company {
+        color: #c9a227;
+        font-size: 12px;
+        font-weight: bold;
+        letter-spacing: 1px;
+        margin-bottom: 8px;
+    }
+
+
+    .all-car-info h3 {
+        font-size: 20px;
+        margin-bottom: 12px;
+    }
+
+
+    .all-car-price {
+        font-size: 17px;
+        font-weight: bold;
+        margin-bottom: 18px;
+    }
+
+
+    /* CAR SPECS */
+
+    .mini-specs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+
+
+    .mini-specs span {
+        font-size: 12px;
+        padding: 6px 9px;
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        border-radius: 4px;
+    }
+
+
+    /* BUTTONS */
+
+    .all-car-buttons {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+
+    .all-car-buttons a:first-child {
+        flex: 1;
+        text-align: center;
+        padding: 11px;
+        background-color: #c9a227;
+        color: #111111;
+        text-decoration: none;
+        font-size: 13px;
+        font-weight: bold;
+        border-radius: 4px;
+    }
+
+
+    .heart-button {
+        padding: 8px 13px;
+        border: 1px solid #c9a227;
+        color: #c9a227;
+        text-decoration: none;
+        font-size: 20px;
+        border-radius: 4px;
+    }
+
+
+    /* RESPONSIVE (car grid only — the navbar/hamburger responsive
+       rules already live in style.css, shared by every page) */
+
+    @media (max-width: 1100px) {
+
+        .all-cars-grid {
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+    }
+
+
+    @media (max-width: 800px) {
+
+        .all-cars-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+    }
+
+
+    @media (max-width: 550px) {
+
+        .all-cars-grid {
+            grid-template-columns: 1fr;
+        }
+
+
+        .cars-page-hero-content h1 {
+            font-size: 32px;
+        }
+
+    }
+
