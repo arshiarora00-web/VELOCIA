@@ -1,77 +1,425 @@
-# VELOCIA React project
+<div align="center">
 
-## Run
-1. Install Node.js (LTS).
-2. Open this folder in VS Code / IntelliJ.
-3. Run `npm install`.
-4. Run `npm run dev`.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B0E,45:171A1D,100:C9A227&height=260&section=header&text=VELOCIA&fontSize=96&fontColor=FFFFFF&fontAlignY=36&desc=DISCOVER%20%E2%80%A2%20COMPARE%20%E2%80%A2%20DRIVE&descSize=18&descColor=C9A227&descAlignY=58&animation=fadeIn" width="100%"/>
 
-## Folder structure
-- `public/`: kept as Vite's standard static-assets folder. Put static images/icons here if needed.
-- `src/pages/`: React page components.
-- `src/styles/`: global and page-specific CSS (one copy only).
-- `src/legacy-js/`: custom JavaScript used by the existing pages (one copy only).
-- `src/data/cars-source.js`: car-card data markup exported as a JavaScript string for the Search Cars filter.
-- `index.html`, `package.json`, `vite.config.js`: standard Vite project files at the root.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=C9A227&center=true&vCenter=true&width=700&lines=THE+ART+OF+AUTOMOTIVE+DISCOVERY.;Find+the+car+that+fits+your+personality.;Explore+%E2%80%A2+Match+%E2%80%A2+Test+Drive.;Make+car+discovery+an+experience." alt="VELOCIA tagline"/>
 
-All custom CSS, JavaScript, HTML data and React components are inside `src/`. The standard `public/` folder is intentionally retained.
-# VELOCIA — Automotive Showcase Platform
+<br/><br/>
 
-A modern web-based platform for exploring cars, discovering vehicle details, and managing customer enquiries through an administrative dashboard.
+**A premium automotive showcase platform where car exploration,**
+**personalized discovery and modern web technology come together.**
 
-## Overview
+<br/>
 
-VELOCIA provides an intuitive interface for users to explore vehicles, search according to their preferences, and submit test-drive enquiries. It also features an admin dashboard for managing vehicle listings, users, reviews, and customer enquiries.
+[![React](https://img.shields.io/badge/REACT-FRONTEND-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/VITE-BUILD_TOOL-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
+[![JavaScript](https://img.shields.io/badge/JAVASCRIPT-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![CSS3](https://img.shields.io/badge/CSS3-STYLING-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
-## Features
+![Stars](https://img.shields.io/github/stars/arshiarora00-web/VELOCIA?style=for-the-badge&color=C9A227&labelColor=171A1D)
+![Forks](https://img.shields.io/github/forks/arshiarora00-web/VELOCIA?style=for-the-badge&color=C9A227&labelColor=171A1D)
+![Last Commit](https://img.shields.io/github/last-commit/arshiarora00-web/VELOCIA?style=for-the-badge&color=C9A227&labelColor=171A1D)
 
-- **Car Discovery:** Browse and explore available vehicles.
-- **Smart Search:** Search by make, body type, budget, and model.
-- **Recently Viewed Cars:** Revisit previously explored vehicles.
-- **Test Drive Booking:** Submit test-drive requests and enquiries.
-- **Admin Dashboard:** Manage vehicle listings and platform activity.
-- **User Management:** View registered users.
-- **Review Management:** Manage customer reviews and feedback.
-- **Enquiry Management:** Review customer enquiries and contact details.
+<br/>
 
-## Technologies Used
+[**ABOUT**](#about) &nbsp;&bull;&nbsp; [**FEATURES**](#features) &nbsp;&bull;&nbsp; [**DESIGN**](#design) &nbsp;&bull;&nbsp; [**TECH**](#technologies) &nbsp;&bull;&nbsp; [**STRUCTURE**](#architecture) &nbsp;&bull;&nbsp; [**RUN IT**](#getting-started) &nbsp;&bull;&nbsp; [**ROADMAP**](#roadmap) &nbsp;&bull;&nbsp; [**TEAM**](#team)
 
-- HTML5
-- CSS3
-- JavaScript
-- Git and GitHub
+</div>
 
-## Project Structure
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B0E,50:C9A227,100:080B0E&height=3" width="100%"/>
+
+<a id="about"></a>
+
+<div align="center">
+
+## ✦ ABOUT VELOCIA ✦
+
+</div>
+
+**VELOCIA** is a modern automotive showcase platform built to redefine the way people explore and discover cars.
+
+With a premium visual identity and an intuitive interface, users can **browse vehicles, explore specifications, search by their own preferences, and find cars that match their personality and lifestyle**. Interactive discovery, personalized features and a complete admin side live together in one unified application.
+
+<div align="center">
+
+> ### *Make car discovery an experience, not just a search.*
+
+<br/>
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+### 🔍
+**DISCOVER**
+
+Browse a curated collection of vehicles with rich details.
+
+</td>
+<td align="center" width="33%">
+
+### 🎯
+**PERSONALIZE**
+
+A quiz and a personality match point you to your perfect car.
+
+</td>
+<td align="center" width="33%">
+
+### 🛠️
+**MANAGE**
+
+A built-in admin side for listings, users, reviews and enquiries.
+
+</td>
+</tr>
+</table>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B0E,50:C9A227,100:080B0E&height=3" width="100%"/>
+
+<a id="features"></a>
+
+<div align="center">
+
+## ✦ PLATFORM FEATURES ✦
+
+</div>
+
+<h3 align="center">🏁 EXPLORE &amp; DISCOVER</h3>
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+**🚘 Car Showcase**
+
+Explore a collection of vehicles with detailed information and specifications.
+
+</td>
+<td align="center" width="33%">
+
+**🔎 Smart Search**
+
+Search and filter cars by brand, model, budget and body type.
+
+</td>
+<td align="center" width="33%">
+
+**🕘 Recently Viewed**
+
+Quickly revisit the vehicles you explored earlier.
+
+</td>
+</tr>
+</table>
+
+<h3 align="center">✨ PERSONALIZED EXPERIENCE</h3>
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+**🧩 Car Finder Quiz**
+
+Discover suitable vehicles through an interactive, preference-based quiz.
+
+</td>
+<td align="center" width="33%">
+
+**🪞 Car Personality Match**
+
+Find cars that align with your personality and lifestyle.
+
+</td>
+<td align="center" width="33%">
+
+**🌗 Theme Switching**
+
+Switch between a sleek Dark Mode and a clean Light Mode.
+
+</td>
+</tr>
+</table>
+
+<h3 align="center">📋 MANAGEMENT &amp; ENQUIRIES</h3>
+
+<table>
+<tr>
+<td align="center" width="20%">
+
+**🏎️ Test Drive Enquiries**
+
+Submit test-drive requests and vehicle enquiries.
+
+</td>
+<td align="center" width="20%">
+
+**📊 Admin Dashboard**
+
+Manage vehicle listings and platform activity.
+
+</td>
+<td align="center" width="20%">
+
+**👥 User Management**
+
+View and manage registered users.
+
+</td>
+<td align="center" width="20%">
+
+**⭐ Review Management**
+
+Manage customer reviews and feedback.
+
+</td>
+<td align="center" width="20%">
+
+**📨 Enquiry Management**
+
+Review enquiries and contact information.
+
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B0E,50:C9A227,100:080B0E&height=3" width="100%"/>
+
+<a id="design"></a>
+
+<div align="center">
+
+## ✦ DESIGN PHILOSOPHY ✦
+
+*A premium, automotive-inspired design language.*
+
+<br/>
+
+![Black](https://img.shields.io/badge/BLACK-080B0E-080B0E?style=for-the-badge&labelColor=080B0E&color=2a2d31)
+![Charcoal](https://img.shields.io/badge/CHARCOAL-171A1D-171A1D?style=for-the-badge&labelColor=171A1D&color=2a2d31)
+![Gold](https://img.shields.io/badge/GOLD-C9A227-C9A227?style=for-the-badge&labelColor=C9A227&color=C9A227)
+![White](https://img.shields.io/badge/WHITE-FFFFFF-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF&logoColor=black)
+
+<br/>
+
+| 🎨 Visual Identity | 🧭 Navigation | 📱 Responsiveness | 🧱 Consistency |
+|:---:|:---:|:---:|:---:|
+| Sophisticated black &amp; gold palette | Organized pages, intuitive flow | Layouts for different screen sizes | Reusable React components |
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B0E,50:C9A227,100:080B0E&height=3" width="100%"/>
+
+<a id="technologies"></a>
+
+<div align="center">
+
+## ✦ TECH STACK ✦
+
+<img src="https://skillicons.dev/icons?i=react,js,html,css,vite,git,github,vscode&perline=8" height="56"/>
+
+<br/><br/>
+
+| Technology | Purpose |
+|:---|:---|
+| ⚛️ **React.js** | Component-based frontend development |
+| 🟨 **JavaScript (ES6+)** | Application functionality |
+| 🌐 **HTML5** | Webpage structure |
+| 🎨 **CSS3** | Styling and responsive layouts |
+| ⚡ **Vite** | Lightning-fast dev server and build environment |
+| 🔀 **Git &amp; GitHub** | Version control, hosting and collaboration |
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B0E,50:C9A227,100:080B0E&height=3" width="100%"/>
+
+<a id="architecture"></a>
+
+<div align="center">
+
+## ✦ PROJECT STRUCTURE ✦
+
+</div>
 
 ```text
 VELOCIA/
-├── car showcase new/
-├── .vscode/
+│
+├── public/                  →  Static assets
+│
+├── src/
+│   ├── pages/               →  React page components
+│   ├── styles/              →  Global and page-specific CSS
+│   ├── legacy-js/           →  Existing JavaScript functionality
+│   └── data/
+│       └── cars-source.js   →  Vehicle data source
+│
+├── index.html
+├── package.json
+├── vite.config.js
 └── README.md
 ```
 
-## Getting Started
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B0E,50:C9A227,100:080B0E&height=3" width="100%"/>
 
-1. Clone the repository:
+<a id="getting-started"></a>
 
-   ```bash
-   git clone https://github.com/arshiarora00-web/VELOCIA.git
-   ```
+<div align="center">
 
-2. Open the project folder in Visual Studio Code.
-3. Open the `index.html` file in your browser, or run it using the Live Server extension.
+## ✦ START YOUR ENGINE ✦
 
-## Future Improvements
+*Run VELOCIA locally in under a minute.*
 
-- Advanced vehicle comparison.
-- Database integration for persistent data storage.
-- Enhanced authentication and access control.
-- Improved responsiveness and accessibility.
+</div>
 
-## Purpose
+**Requirements:** Node.js (LTS) &nbsp;•&nbsp; npm &nbsp;•&nbsp; Visual Studio Code or IntelliJ IDEA
 
-This project demonstrates practical web development skills through an automotive showcase interface and administrative management features.
+**1️⃣ &nbsp;Clone the repository**
 
----
+```bash
+git clone https://github.com/arshiarora00-web/VELOCIA.git
+```
 
-**VELOCIA — Discover. Compare. Drive.**
+**2️⃣ &nbsp;Enter the project**
+
+```bash
+cd VELOCIA
+```
+
+**3️⃣ &nbsp;Install dependencies**
+
+```bash
+npm install
+```
+
+**4️⃣ &nbsp;Ignite the dev server**
+
+```bash
+npm run dev
+```
+
+**5️⃣ &nbsp;Open VELOCIA** — head to the local URL shown in your terminal, usually:
+
+```text
+http://localhost:5173
+```
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B0E,50:C9A227,100:080B0E&height=3" width="100%"/>
+
+<a id="roadmap"></a>
+
+<div align="center">
+
+## ✦ ROAD AHEAD ✦
+
+*VELOCIA is always open to new possibilities.*
+
+<br/>
+
+<table>
+<tr>
+<td align="center" width="20%">
+
+### 🤖
+**AI-Powered Recommendations**
+
+More personalized vehicle discovery.
+
+</td>
+<td align="center" width="20%">
+
+### 🗄️
+**Database Integration**
+
+Persistent storage of application data.
+
+</td>
+<td align="center" width="20%">
+
+### 🔐
+**Secure Authentication**
+
+Improved login with email OTP verification.
+
+</td>
+<td align="center" width="20%">
+
+### ⚖️
+**Vehicle Comparison**
+
+Compare multiple vehicles in one dedicated view.
+
+</td>
+<td align="center" width="20%">
+
+### 🚀
+**Performance Boost**
+
+Faster loading and better accessibility.
+
+</td>
+</tr>
+</table>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B0E,50:C9A227,100:080B0E&height=3" width="100%"/>
+
+<a id="team"></a>
+
+<div align="center">
+
+## ✦ THE TEAM ✦
+
+*The minds and hands behind VELOCIA.*
+
+<br/>
+
+<table>
+<tr>
+<td align="center" width="25%">
+
+### 👩‍💻
+**Arshia**
+
+
+</td>
+<td align="center" width="25%">
+
+### 👩‍💻
+**Sanchi**
+
+</td>
+<td align="center" width="25%">
+
+### 👩‍💻
+**Sakshi**
+
+</td>
+<td align="center" width="25%">
+
+### 👩‍💻
+**Vrinda**
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+VELOCIA represents the practical application of modern frontend development through a real-world themed project, balancing technical implementation, usability and visual presentation.
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B0E,45:171A1D,100:C9A227&height=170&section=footer&text=DISCOVER.%20COMPARE.%20DRIVE.&fontSize=26&fontColor=FFFFFF&fontAlignY=68" width="100%"/>
+
+*Where automotive passion meets modern technology.*
+
+**Made with dedication and passion by Team VELOCIA** 🏁
+
+</div>
