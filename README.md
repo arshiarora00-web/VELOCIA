@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B0E,45:171A1D,100:C9A227&height=260&section=header&text=VELOCIA&fontSize=96&fontColor=FFFFFF&fontAlignY=36&desc=DISCOVER%20%E2%80%A2%20COMPARE%20%E2%80%A2%20DRIVE&descSize=18&descColor=C9A227&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D0F,45:15191D,100:C9A227&height=260&section=header&text=VELOCIA&fontSize=96&fontColor=FFFFFF&fontAlignY=36&desc=DISCOVER%20%E2%80%A2%20COMPARE%20%E2%80%A2%20DRIVE&descSize=18&descColor=C9A227&descAlignY=58&animation=fadeIn" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=C9A227&center=true&vCenter=true&width=700&lines=THE+ART+OF+AUTOMOTIVE+DISCOVERY.;Find+the+car+that+fits+your+personality.;Explore+%E2%80%A2+Match+%E2%80%A2+Test+Drive.;Make+car+discovery+an+experience." alt="VELOCIA tagline"/>
 
@@ -16,9 +16,9 @@
 [![JavaScript](https://img.shields.io/badge/JAVASCRIPT-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![CSS3](https://img.shields.io/badge/CSS3-STYLING-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
-![Stars](https://img.shields.io/github/stars/arshiarora00-web/VELOCIA?style=for-the-badge&color=C9A227&labelColor=171A1D)
-![Forks](https://img.shields.io/github/forks/arshiarora00-web/VELOCIA?style=for-the-badge&color=C9A227&labelColor=171A1D)
-![Last Commit](https://img.shields.io/github/last-commit/arshiarora00-web/VELOCIA?style=for-the-badge&color=C9A227&labelColor=171A1D)
+![Stars](https://img.shields.io/github/stars/arshiarora00-web/VELOCIA?style=for-the-badge&color=C9A227&labelColor=15191D)
+![Forks](https://img.shields.io/github/forks/arshiarora00-web/VELOCIA?style=for-the-badge&color=C9A227&labelColor=15191D)
+![Last Commit](https://img.shields.io/github/last-commit/arshiarora00-web/VELOCIA?style=for-the-badge&color=C9A227&labelColor=15191D)
 
 <br/>
 
@@ -26,7 +26,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B0E,50:C9A227,100:080B0E&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0D0F,50:C9A227,100:0B0D0F&height=3" width="100%"/>
 
 <a id="about"></a>
 
@@ -77,7 +77,7 @@ A built-in admin side for listings, users, reviews and enquiries.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B0E,50:C9A227,100:080B0E&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0D0F,50:C9A227,100:0B0D0F&height=3" width="100%"/>
 
 <a id="features"></a>
 
@@ -185,7 +185,7 @@ Review enquiries and contact information.
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B0E,50:C9A227,100:080B0E&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0D0F,50:C9A227,100:0B0D0F&height=3" width="100%"/>
 
 <a id="design"></a>
 
@@ -197,20 +197,35 @@ Review enquiries and contact information.
 
 <br/>
 
-![Black](https://img.shields.io/badge/BLACK-080B0E-080B0E?style=for-the-badge&labelColor=080B0E&color=2a2d31)
-![Charcoal](https://img.shields.io/badge/CHARCOAL-171A1D-171A1D?style=for-the-badge&labelColor=171A1D&color=2a2d31)
-![Gold](https://img.shields.io/badge/GOLD-C9A227-C9A227?style=for-the-badge&labelColor=C9A227&color=C9A227)
-![White](https://img.shields.io/badge/WHITE-FFFFFF-FFFFFF?style=for-the-badge&labelColor=FFFFFF&color=FFFFFF&logoColor=black)
+![Midnight](https://img.shields.io/badge/MIDNIGHT-0B0D0F-0B0D0F?style=for-the-badge&labelColor=15191D)
+![Carbon](https://img.shields.io/badge/CARBON-15191D-15191D?style=for-the-badge&labelColor=0B0D0F)
+![Champagne](https://img.shields.io/badge/CHAMPAGNE-C9A227-C9A227?style=for-the-badge&labelColor=15191D)
+![Titanium](https://img.shields.io/badge/TITANIUM-AEB8BD-AEB8BD?style=for-the-badge&labelColor=15191D)
+![Frost](https://img.shields.io/badge/FROST-E9EEF0-E9EEF0?style=for-the-badge&labelColor=15191D)
+![Steel](https://img.shields.io/badge/STEEL-6F8791-6F8791?style=for-the-badge&labelColor=15191D)
+![Border](https://img.shields.io/badge/BORDER-262A30-262A30?style=for-the-badge&labelColor=15191D)
+
+<br/>
+
+| Colour | Hex | Role |
+|:---|:---:|:---|
+| **Midnight** | `#0B0D0F` | Main dark background |
+| **Carbon** | `#15191D` | Slightly lighter panels |
+| **Champagne** | `#C9A227` | Gold accent colour |
+| **Titanium** | `#AEB8BD` | Light grey text |
+| **Frost** | `#E9EEF0` | Almost-white text |
+| **Steel** | `#6F8791` | Blue-grey buttons |
+| **Border** | `#262A30` | Borders and dividers |
 
 <br/>
 
 | 🎨 Visual Identity | 🧭 Navigation | 📱 Responsiveness | 🧱 Consistency |
 |:---:|:---:|:---:|:---:|
-| Sophisticated black &amp; gold palette | Organized pages, intuitive flow | Layouts for different screen sizes | Reusable React components |
+| Sophisticated midnight &amp; champagne-gold palette | Organized pages, intuitive flow | Layouts for different screen sizes | Reusable React components |
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B0E,50:C9A227,100:080B0E&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0D0F,50:C9A227,100:0B0D0F&height=3" width="100%"/>
 
 <a id="technologies"></a>
 
@@ -233,7 +248,7 @@ Review enquiries and contact information.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B0E,50:C9A227,100:080B0E&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0D0F,50:C9A227,100:0B0D0F&height=3" width="100%"/>
 
 <a id="architecture"></a>
 
@@ -261,7 +276,7 @@ VELOCIA/
 └── README.md
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B0E,50:C9A227,100:080B0E&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0D0F,50:C9A227,100:0B0D0F&height=3" width="100%"/>
 
 <a id="getting-started"></a>
 
@@ -305,7 +320,7 @@ npm run dev
 http://localhost:5173
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B0E,50:C9A227,100:080B0E&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0D0F,50:C9A227,100:0B0D0F&height=3" width="100%"/>
 
 <a id="roadmap"></a>
 
@@ -364,7 +379,7 @@ Faster loading and better accessibility.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B0E,50:C9A227,100:080B0E&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0D0F,50:C9A227,100:0B0D0F&height=3" width="100%"/>
 
 <a id="team"></a>
 
@@ -416,7 +431,7 @@ VELOCIA represents the practical application of modern frontend development thro
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B0E,45:171A1D,100:C9A227&height=170&section=footer&text=DISCOVER.%20COMPARE.%20DRIVE.&fontSize=26&fontColor=FFFFFF&fontAlignY=68" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D0F,45:15191D,100:C9A227&height=170&section=footer&text=DISCOVER.%20COMPARE.%20DRIVE.&fontSize=26&fontColor=FFFFFF&fontAlignY=68" width="100%"/>
 
 *Where automotive passion meets modern technology.*
 
