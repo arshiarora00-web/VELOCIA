@@ -92,7 +92,46 @@ export default function ContactPage() {
  
 {/*  ================= FOOTER =================  */}
  
-<div className="footer" id="contact"> <div className="container footer-grid"> <div className="footer-col footer-brand"> <div className="logo">VELO<span>CIA</span></div> <p>The showroom, reimagined online. Compare, shortlist and get ready to drive.</p> <div className="newsletter"> <input type="email" placeholder="Your email address" /> <button type="submit" className="btn btn-outline">Subscribe</button> </div> </div> <div className="footer-col"> <h4>Explore</h4> <a href="#launches">New Launches</a> <a href="#featured">Featured Cars</a> <a href="#brands">Popular Brands</a> <a href="#poll">Poll</a> </div> <div className="footer-col"> <h4>Company</h4> <a href="#">About Us</a> <a href="#">Careers</a> <a href="#">Press</a> <a href="#">Dealer Login</a> </div> <div className="footer-col"> <h4>Get in Touch</h4> <a href="tel:+911234567890">+91 12345 67890</a> <a href="mailto:hello@velocia.example">hello@velocia.example</a> <div className="social-row"> <a href="#">IG</a> <a href="#">YT</a> <a href="#">X</a> <a href="#">FB</a> </div> </div> </div> <div className="container footer-bottom"> <p>© 2026 VELOCIA. Built as a student project.</p> <p>Privacy · Terms · Sitemap</p> </div> </div>
- 
+<div className="footer" id="contact"> 
+    <div className="container footer-grid"> 
+        <div className="footer-col footer-brand"> 
+            <div className="logo">VELO<span>CIA</span></div> 
+            <p>The showroom, reimagined online. Compare, shortlist and get ready to drive.</p> 
+            <div className="newsletter"> 
+                <input type="email" placeholder="Your email address" /> 
+                <button type="submit" className="btn btn-outline">Subscribe</button> 
+            </div> 
+        </div> 
+        <div className="footer-col"> 
+            <h4>Explore</h4> 
+            <a href="#launches">New Launches</a> 
+            <a href="#featured">Featured Cars</a> 
+            <a href="#brands">Popular Brands</a> 
+            <a href="#poll">Poll</a> 
+        </div> 
+        <div className="footer-col"> 
+            <h4>Company</h4> 
+            <a href="#">About Us</a> 
+            <a href="#">Careers</a> 
+            <a href="#">Press</a> 
+            <a href="#">Dealer Login</a> 
+        </div> 
+        <div className="footer-col"> 
+            <h4>Get in Touch</h4> 
+            <a href="tel:+911234567890">+91 12345 67890</a> 
+            <a href="mailto:hello@velocia.example">hello@velocia.example</a> 
+            <div className="social-row">
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">IG</a>
+                <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YT</a>
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">FB</a>
+                <a href="https://x.com/" target="_blank" rel="noopener noreferrer">X</a>
+            </div> 
+        </div> 
+    </div> 
+    <div className="container footer-bottom"> 
+        <p>© 2026 VELOCIA. Built as a student project.</p> 
+        <p>Privacy · Terms · Sitemap</p> 
+    </div> 
+</div>
   </>);
 }

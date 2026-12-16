@@ -207,3 +207,90 @@
 
     }
 
+
+/* =================================
+   CAR FINDER PROMO BANNER
+================================= */
+
+.car-finder-promo {
+    margin: 50px auto;
+    padding: 45px 50px;
+    max-width: 1200px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+
+    background: linear-gradient(
+        120deg,
+        #121a20,
+        #1c252b
+    );
+
+    border: 1px solid rgba(201, 162, 39, 0.35);
+    border-radius: 12px;
+}
+
+.car-finder-promo-text {
+    max-width: 650px;
+}
+
+.car-finder-promo-text h2 {
+    font-size: 34px;
+    font-weight: 500;
+    color: #f5f2eb;
+    margin-bottom: 15px;
+}
+
+.car-finder-promo-text h2 span {
+    color: #c9a227;
+}
+
+.car-finder-promo-text > p:not(.car-finder-eyebrow) {
+    color: #a9adb0;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.car-finder-promo-text .btn {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.car-finder-promo-mark {
+    color: #c9a227;
+    font-size: 42px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.car-finder-promo-mark span {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #a9adb0;
+    margin-top: 8px;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .car-finder-promo {
+        padding: 30px 22px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .car-finder-promo-text h2 {
+        font-size: 27px;
+    }
+
+    .car-finder-promo-mark {
+        font-size: 30px;
+    }
+
+}

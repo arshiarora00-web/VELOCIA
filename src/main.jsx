@@ -8,6 +8,7 @@ import AudiRs7Page from './pages/audi-rs7.jsx';
 import BrandsPage from './pages/brands.jsx';
 import CarDetailsPage from './pages/car-details.jsx';
 import CarsPage from './pages/cars.jsx';
+import CarFinderPage from './pages/car-finder.jsx';
 import ComparePage from './pages/compare.jsx';
 import ContactPage from './pages/contact.jsx';
 import HyundaiCretaPage from './pages/hyundai-creta.jsx';
@@ -133,6 +134,7 @@ function AppRoutes() {
       <Route path='/brands.html' element={<BrandsPage />} />
       <Route path='/car-details.html' element={<CarDetailsPage />} />
       <Route path='/cars.html' element={<CarsPage />} />
+      <Route path='/car-finder.html' element={<CarFinderPage />} />
       <Route path='/compare.html' element={<ComparePage />} />
       <Route path='/contact.html' element={<ContactPage />} />
       <Route path='/hyundai-creta.html' element={<HyundaiCretaPage />} />
