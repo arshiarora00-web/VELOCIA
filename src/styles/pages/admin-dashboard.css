@@ -374,3 +374,231 @@
         .clear-data:hover { background: #c9a227; color: #111; }
         @media (max-width: 1100px) { .analytics-grid { grid-template-columns: 1fr; } }
     
+/* =================================
+   ADMIN DASHBOARD RESPONSIVE FIX
+================================= */
+
+/* TABLET */
+@media (max-width: 1100px) {
+    .admin-main {
+        padding: 30px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .analytics-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+
+    /* HAMBURGER BUTTON */
+    .sidebar-hamburger {
+        display: flex;
+        position: fixed;
+        top: 18px;
+        left: 18px;
+        z-index: 1002;
+        width: 42px;
+        height: 42px;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 5px;
+        background: #12191f;
+        border: 1px solid #283038;
+        border-radius: 7px;
+        cursor: pointer;
+    }
+
+    .sidebar-hamburger div {
+        width: 21px;
+        height: 2px;
+        background: #c9a227;
+        transition: 0.3s;
+    }
+
+    /* SIDEBAR CLOSED BY DEFAULT */
+    .sidebar {
+        width: 260px;
+        height: 100vh;
+        position: fixed;
+        top: 0;
+        left: 0;
+        padding: 85px 20px 25px;
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+        z-index: 1001;
+    }
+
+    /* SIDEBAR OPEN */
+    .sidebar-checkbox:checked ~ .admin-container .sidebar {
+        transform: translateX(0);
+    }
+
+    /* DARK BACKGROUND */
+    .sidebar-overlay {
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.65);
+        z-index: 1000;
+    }
+
+    .sidebar-checkbox:checked ~ .sidebar-overlay {
+        display: block;
+    }
+
+    /* HAMBURGER TO CROSS */
+    .sidebar-checkbox:checked ~ .sidebar-hamburger div:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    .sidebar-checkbox:checked ~ .sidebar-hamburger div:nth-child(2) {
+        opacity: 0;
+    }
+
+    .sidebar-checkbox:checked ~ .sidebar-hamburger div:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+
+    /* MAIN CONTENT */
+    .admin-main {
+        width: 100%;
+        margin-left: 0;
+        padding: 85px 16px 25px;
+    }
+
+    /* HEADER */
+    .dashboard-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        margin-bottom: 28px;
+    }
+
+    .dashboard-header h1 {
+        font-size: 26px;
+    }
+
+    .dashboard-header p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .admin-profile {
+        padding: 10px 14px;
+        font-size: 13px;
+    }
+
+    /* STATISTICS */
+    .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        margin-bottom: 30px;
+    }
+
+    .stat-card {
+        padding: 17px 14px;
+    }
+
+    .stat-card p {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    .stat-card h2 {
+        font-size: 26px;
+    }
+
+    /* ANALYTICS */
+    .analytics-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin-bottom: 30px;
+    }
+
+    .panel {
+        padding: 18px 14px;
+        min-width: 0;
+    }
+
+    .panel h2 {
+        font-size: 18px;
+    }
+
+    .section-heading {
+        gap: 10px;
+        align-items: center;
+    }
+
+    .section-heading h2 {
+        font-size: 19px;
+    }
+
+    .clear-data {
+        padding: 7px 12px;
+        flex-shrink: 0;
+    }
+
+    /* RECENT ACTIVITY */
+    .dashboard-section {
+        margin-bottom: 30px;
+    }
+
+    .activity-item {
+        padding: 16px 12px;
+        gap: 12px;
+        align-items: flex-start;
+    }
+
+    .activity-icon {
+        width: 36px;
+        height: 36px;
+        min-width: 36px;
+        font-size: 14px;
+    }
+
+    .activity-info h4 {
+        font-size: 14px;
+        line-height: 1.4;
+    }
+
+    .activity-info p {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    /* PREVENT HORIZONTAL SCROLL */
+    .admin-container,
+    .admin-main,
+    .analytics-grid,
+    .panel {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+/* VERY SMALL PHONES */
+@media (max-width: 380px) {
+    .admin-main {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .stats-grid {
+        gap: 9px;
+    }
+
+    .stat-card {
+        padding: 14px 10px;
+    }
+
+    .stat-card h2 {
+        font-size: 23px;
+    }
+}

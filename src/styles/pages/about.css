@@ -337,3 +337,238 @@
             }
         }
     
+/* =====================================
+   ABOUT PAGE - RESPONSIVE DESIGN
+===================================== */
+
+/* TABLET */
+@media (max-width: 900px) {
+
+    .about-hero {
+        min-height: 350px;
+        padding: 45px 25px;
+    }
+
+    .about-hero h1 {
+        font-size: 44px;
+    }
+
+    .story-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .story-image img {
+        height: 350px;
+    }
+
+    .mission-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-cta {
+        padding: 45px 25px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+
+    /* HERO */
+    .about-hero {
+        min-height: 280px;
+        padding: 40px 18px;
+    }
+
+    .about-hero h1 {
+        font-size: 34px;
+    }
+
+    .about-hero p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    /* COMMON SECTIONS */
+    .about-section {
+        width: 90%;
+        margin: 50px auto;
+    }
+
+    .about-section-title {
+        margin-bottom: 30px;
+    }
+
+    .about-section-title h2 {
+        font-size: 27px;
+    }
+
+    .about-section-title p {
+        font-size: 13px;
+    }
+
+    /* OUR STORY */
+    .story-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .story-image img {
+        height: 230px;
+    }
+
+    .story-content h2 {
+        font-size: 29px;
+    }
+
+    .story-content p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    /* MISSION AND VISION */
+    .mission-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .mission-card {
+        padding: 22px;
+    }
+
+    .mission-card h3 {
+        font-size: 22px;
+    }
+
+    .mission-card p {
+        font-size: 14px;
+    }
+
+    /* WHY CHOOSE US */
+    .why-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .why-card {
+        padding: 22px;
+    }
+
+    .why-card h3 {
+        font-size: 18px;
+    }
+
+    .why-card p {
+        font-size: 14px;
+    }
+
+    /* STATISTICS */
+    .stats-section {
+        padding: 45px 15px;
+    }
+
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px 12px;
+    }
+
+    .stat-box h2 {
+        font-size: 32px;
+    }
+
+    .stat-box p {
+        font-size: 13px;
+    }
+
+    /* CALL TO ACTION */
+    .about-cta {
+        width: 90%;
+        margin: 55px auto;
+        padding: 35px 18px;
+    }
+
+    .about-cta h2 {
+        font-size: 25px;
+    }
+
+    .about-cta p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .about-btn {
+        padding: 13px 22px;
+    }
+
+    /* FOOTER - SAME AS HOME PAGE */
+    .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 25px 12px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-brand .logo,
+    .footer-brand p {
+        text-align: center;
+    }
+
+    .newsletter {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .newsletter input,
+    .newsletter button {
+        width: 100%;
+        text-align: center;
+    }
+
+    .footer-col:not(.footer-brand) {
+        min-width: 0;
+    }
+
+    .footer-col h4 {
+        font-size: 14px;
+    }
+
+    .footer-col a {
+        font-size: 11px;
+        line-height: 1.8;
+        overflow-wrap: anywhere;
+    }
+
+    .social-row {
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .footer-bottom {
+        text-align: center;
+        padding: 18px 10px;
+    }
+
+    .footer-bottom p {
+        font-size: 11px;
+        line-height: 1.8;
+    }
+
+}

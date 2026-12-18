@@ -8,7 +8,23 @@ export default function ViewUsersPage() {
     return () => { cancelled = true; };
   }, []);
   return (<>
- 
+{/* MOBILE SIDEBAR */}
+<input
+    type="checkbox"
+    id="sidebarToggle"
+    className="sidebar-checkbox"
+/>
+
+<label htmlFor="sidebarToggle" className="sidebar-hamburger">
+    <div></div>
+    <div></div>
+    <div></div>
+</label>
+
+<label
+    htmlFor="sidebarToggle"
+    className="sidebar-overlay"
+></label>
 <div className="admin-container"> {/*  ================= SIDEBAR =================  */} <aside className="sidebar"> <div className="admin-logo">
                 VELO<span>CIA</span> </div> <div className="admin-menu"> <a href="admin-dashboard.html">
                     Dashboard

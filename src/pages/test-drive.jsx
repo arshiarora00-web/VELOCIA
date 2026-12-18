@@ -11,31 +11,69 @@ export default function TestDrivePage() {
  
 {/*  ================= NAVBAR =================  */}
  
-<div className="navbar"> <div className="container navbar-inner"> {/*  LOGO  */} <a href="index.html" className="logo">
-            VELO<span>CIA</span> </a> {/*  NAVIGATION  */} <div className="nav-links"> {/*  HOME  */} <a href="index.html">Home</a> {/*  EXPLORE CARS DROPDOWN  */} <div className="dropdown"> <a href="cars.html" className="dropdown-title">
-                    Explore Cars <span>▾</span> </a> <div className="dropdown-menu"> <a href="cars.html">
-                        All Cars
-                    </a> <a href="brands.html">
-                        Brands
-                    </a> <a href="compare.html">
-                        Compare Cars
-                    </a> </div> </div> {/*  MORE DROPDOWN  */} <div className="dropdown"> <a href="#" className="dropdown-title">
-                    More <span>▾</span> </a> <div className="dropdown-menu"> <a href="wishlist.html">
-                        Wishlist
-                    </a> <a href="reviews.html">
-                        Reviews
-                    </a> <a href="about.html">
-                        About Us
-                    </a> <a href="contact.html">
-                        Contact Us
-                    </a> </div> </div> {/*  LOGIN  */} <a href="login.html">
-                Login
-            </a> </div> {/*  TEST DRIVE BUTTON  */} <a href="test-drive.html" className="btn btn-primary desktop-only">
+{/* NAVBAR */}
+<div className="navbar">
+    <div className="container navbar-inner">
 
+        <a href="index.html" className="logo">
+            VELO<span>CIA</span>
+        </a>
+
+        <div className="nav-links">
+            <a href="index.html">Home</a>
+
+            <div className="dropdown">
+                <a href="cars.html" className="dropdown-title">
+                    Explore Cars <span>▾</span>
+                </a>
+
+                <div className="dropdown-menu">
+                    <a href="cars.html">All Cars</a>
+                    <a href="brands.html">Brands</a>
+                    <a href="car-finder.html">Car Finder Quiz</a>
+                    <a href="compare.html">Compare Cars</a>
+                    <a href="recently-viewed.html">Recently Viewed</a>
+                </div>
+            </div>
+
+            <div className="dropdown mobile-hide">
+                <a href="#" className="dropdown-title">
+                    More <span>▾</span>
+                </a>
+
+                <div className="dropdown-menu">
+                    <a href="wishlist.html">Wishlist</a>
+                    <a href="reviews.html">Reviews</a>
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact Us</a>
+                </div>
+            </div>
+
+            <a href="login.html" className="mobile-hide">Login</a>
+        </div>
+
+        <a href="test-drive.html" className="btn btn-primary desktop-only">
             Book a Test Drive
+        </a>
 
-        </a> </div> {/*  hamburger menu button, only shows on mobile (pure CSS, no JS)  */} <input type="checkbox" id="menuCheckbox" className="menu-checkbox" /> <label htmlFor="menuCheckbox" className="hamburger"> <div></div> <div></div> <div></div> </label> {/*  mobile dropdown menu  */} <div className="mobile-menu"> <a href="index.html">Home</a> <a href="cars.html">All Cars</a> <a href="brands.html">Brands</a> <a href="compare.html">Compare Cars</a> <a href="wishlist.html">Wishlist</a> <a href="reviews.html">Reviews</a> <a href="about.html">About Us</a> <a href="contact.html">Contact Us</a> <a href="login.html">Login / Sign Up</a> </div> </div>
- 
+        <input type="checkbox" id="menuCheckbox" className="menu-checkbox" />
+
+        <label htmlFor="menuCheckbox" className="hamburger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </label>
+
+        <div className="mobile-menu">
+            <a href="wishlist.html">Wishlist</a>
+            <a href="reviews.html">Reviews</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="login.html">Login / Sign Up</a>
+        </div>
+
+    </div>
+</div>
 {/*  ================= HERO =================  */}
  
 <section className="td-hero"> <div className="td-hero-content"> <p>BOOK NOW</p> <h1>Book a <span>Test Drive</span></h1> <p>

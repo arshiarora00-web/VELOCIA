@@ -294,3 +294,97 @@
     }
 
 }
+
+/* ALL CARS - MOBILE RESPONSIVE */
+
+@media (max-width: 550px) {
+
+    .all-cars-section {
+        padding: 50px 16px;
+    }
+
+    .all-cars-grid {
+        display: flex;
+        overflow-x: auto;
+        gap: 16px;
+        padding-bottom: 15px;
+        scroll-snap-type: x mandatory;
+    }
+
+    .all-car-card {
+        flex: 0 0 85%;
+        scroll-snap-align: start;
+    }
+
+    .all-car-card img {
+        height: 190px;
+    }
+
+    .all-car-info {
+        padding: 16px;
+    }
+
+    .all-car-info h3 {
+        font-size: 19px;
+    }
+
+}
+
+
+/* MOBILE FOOTER - SAME AS HOME PAGE */
+
+@media (max-width: 600px) {
+
+    .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 25px 12px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-brand .logo,
+    .footer-brand p {
+        text-align: center;
+    }
+
+    .newsletter {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .newsletter input,
+    .newsletter button {
+        width: 100%;
+        text-align: center;
+    }
+
+    .footer-col:not(.footer-brand) {
+        min-width: 0;
+    }
+
+    .footer-col h4 {
+        font-size: 14px;
+    }
+
+    .footer-col a {
+        font-size: 11px;
+        line-height: 1.8;
+        overflow-wrap: anywhere;
+    }
+
+    .social-row {
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+}

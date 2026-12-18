@@ -12,8 +12,7 @@ export default function TeslaModelSPage() {
 {/*  NAVBAR  */}
  
 {/*  ================= NAVBAR =================  */}
- 
-<div className="navbar"> <div className="container navbar-inner"> {/*  LOGO  */} <a href="index.html" className="logo">
+ <div className="navbar"> <div className="container navbar-inner"> {/*  LOGO  */} <a href="index.html" className="logo">
             VELO<span>CIA</span> </a> {/*  NAVIGATION  */} <div className="nav-links"> {/*  HOME  */} <a href="index.html">Home</a> {/*  EXPLORE CARS DROPDOWN  */} <div className="dropdown"> <a href="cars.html" className="dropdown-title">
                     Explore Cars <span>▾</span> </a> <div className="dropdown-menu"> <a href="cars.html">
                         All Cars
@@ -21,7 +20,7 @@ export default function TeslaModelSPage() {
                         Brands
                     </a> <a href="compare.html">
                         Compare Cars
-                    </a> </div> </div> {/*  MORE DROPDOWN  */} <div className="dropdown"> <a href="#" className="dropdown-title">
+                    </a> </div> </div> {/*  MORE DROPDOWN (hidden on mobile navbar row, moves into hamburger menu)  */} <div className="dropdown mobile-hide"> <a href="#" className="dropdown-title">
                     More <span>▾</span> </a> <div className="dropdown-menu"> <a href="wishlist.html">
                         Wishlist
                     </a> <a href="reviews.html">
@@ -30,7 +29,7 @@ export default function TeslaModelSPage() {
                         About Us
                     </a> <a href="contact.html">
                         Contact Us
-                    </a> </div> </div> {/*  LOGIN  */} <a href="login.html">
+                    </a> </div> </div> {/*  LOGIN (hidden on mobile navbar row, moves into hamburger menu)  */} <a href="login.html" className="mobile-hide">
                 Login
             </a> </div> {/*  TEST DRIVE BUTTON  */} <a href="test-drive.html" className="btn btn-primary desktop-only">
 

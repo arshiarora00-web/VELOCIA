@@ -399,3 +399,186 @@
         }
 
     
+
+/* =====================================
+   BRANDS PAGE - RESPONSIVE DESIGN
+===================================== */
+
+/* TABLET */
+@media (max-width: 900px) {
+
+    .brands-hero {
+        min-height: 320px;
+        padding: 50px 25px;
+    }
+
+    .brands-hero h1 {
+        font-size: 44px;
+    }
+
+    .brands-section {
+        width: 92%;
+        margin: 65px auto;
+    }
+
+    .brands-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .brand-image {
+        height: 200px;
+    }
+
+    .brand-info {
+        padding: 20px;
+    }
+
+    .brand-experience {
+        width: 92%;
+        padding: 40px 25px;
+    }
+
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+
+    /* HERO */
+    .brands-hero {
+        min-height: 280px;
+        padding: 45px 18px;
+    }
+
+    .brands-hero h1 {
+        font-size: 34px;
+    }
+
+    .brands-hero p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    /* BRANDS SECTION */
+    .brands-section {
+        width: 90%;
+        margin: 50px auto;
+    }
+
+    .section-heading {
+        margin-bottom: 30px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .section-heading p {
+        font-size: 13px;
+    }
+
+    .brands-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .brand-card {
+        width: 100%;
+    }
+
+    .brand-image {
+        height: 210px;
+    }
+
+    .brand-info {
+        padding: 18px;
+    }
+
+    .brand-info h2 {
+        font-size: 22px;
+    }
+
+    .brand-info p {
+        font-size: 14px;
+    }
+
+    /* BRAND EXPERIENCE */
+    .brand-experience {
+        width: 90%;
+        margin: 0 auto 55px;
+        padding: 30px 18px;
+    }
+
+    .brand-experience h2 {
+        font-size: 26px;
+    }
+
+    .brand-experience p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    /* FOOTER - SAME AS HOME PAGE */
+    .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 25px 12px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-brand .logo,
+    .footer-brand p {
+        text-align: center;
+    }
+
+    .newsletter {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .newsletter input,
+    .newsletter button {
+        width: 100%;
+        text-align: center;
+    }
+
+    .footer-col:not(.footer-brand) {
+        min-width: 0;
+    }
+
+    .footer-col h4 {
+        font-size: 14px;
+    }
+
+    .footer-col a {
+        font-size: 11px;
+        line-height: 1.8;
+        overflow-wrap: anywhere;
+    }
+
+    .social-row {
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .footer-bottom {
+        text-align: center;
+        padding: 18px 10px;
+    }
+
+    .footer-bottom p {
+        font-size: 11px;
+        line-height: 1.8;
+    }
+
+}

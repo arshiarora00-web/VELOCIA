@@ -206,3 +206,192 @@
             }
         }
     
+/* ===== WISHLIST MOBILE RESPONSIVE ===== */
+
+@media (max-width: 700px) {
+
+    /* NAVBAR */
+    .navbar-inner {
+        height: 70px;
+        justify-content: space-between;
+    }
+
+    .navbar-inner .logo {
+        font-size: 22px;
+    }
+
+    .navbar-inner .nav-links {
+        margin-left: auto;
+        margin-right: 55px;
+        padding-right: 0;
+        gap: 16px;
+    }
+
+    .navbar-inner .nav-links > .dropdown:nth-of-type(2),
+    .navbar-inner .nav-links > a[href="login.html"] {
+        display: none;
+    }
+
+    .navbar-inner .nav-links > .dropdown:first-of-type .dropdown-menu {
+        display: none;
+    }
+
+    .hamburger {
+        right: 20px;
+    }
+
+    /* WISHLIST HERO */
+    .wishlist-hero {
+        padding: 45px 18px;
+    }
+
+    .wishlist-hero h1 {
+        font-size: 32px;
+    }
+
+    .wishlist-hero p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    /* SAVED CARS */
+    .wishlist-section {
+        width: 90%;
+        margin: 40px auto;
+    }
+
+    .wishlist-heading h2 {
+        font-size: 27px;
+    }
+
+    .wishlist-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .wishlist-image img {
+        height: 210px;
+    }
+
+    .wishlist-info {
+        padding: 17px;
+    }
+
+    .wishlist-info h3 {
+        font-size: 20px;
+    }
+
+    .wishlist-buttons {
+        gap: 8px;
+    }
+
+    .wishlist-buttons a,
+    .wishlist-buttons button {
+        font-size: 13px;
+        padding: 11px 5px;
+    }
+
+    .empty-state {
+        padding: 30px 10px;
+    }
+
+    .empty-state h3 {
+        font-size: 23px;
+    }
+
+    /* FOOTER */
+    .footer {
+        padding-top: 35px;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 25px 12px;
+        padding: 0 15px 30px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-brand p {
+        max-width: 300px;
+        text-align: center;
+        margin: 12px auto;
+    }
+
+    .newsletter {
+        width: 100%;
+        max-width: 360px;
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+        margin: 15px auto 5px;
+    }
+
+    .newsletter input {
+        min-width: 0;
+        width: 0;
+    }
+
+    .newsletter button {
+        white-space: nowrap;
+        padding: 10px 13px;
+    }
+
+    .footer-col {
+        min-width: 0;
+    }
+
+    .footer-col h4 {
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
+    .footer-col a {
+        font-size: 11px;
+        overflow-wrap: anywhere;
+    }
+
+    .social-row {
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    .social-row a {
+        width: 27px;
+        height: 27px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 8px;
+        padding: 18px 12px;
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 380px) {
+    .navbar-inner .nav-links {
+        gap: 11px;
+        margin-right: 48px;
+    }
+
+    .navbar-inner .logo {
+        font-size: 19px;
+    }
+
+    .footer-grid {
+        gap: 22px 8px;
+    }
+
+    .footer-col a {
+        font-size: 10px;
+    }
+}

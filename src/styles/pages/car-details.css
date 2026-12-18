@@ -608,4 +608,146 @@
 
         }
 
-    
+/* CAR DETAILS - MOBILE IMPROVEMENTS */
+
+@media (max-width: 650px) {
+
+    .car-details-container {
+        width: 92%;
+        margin: 30px auto;
+    }
+
+    .main-car-image {
+        height: 250px;
+    }
+
+    .car-name {
+        font-size: 29px;
+    }
+
+    .car-price {
+        font-size: 25px;
+    }
+
+    .quick-spec-box {
+        padding: 12px;
+    }
+
+    .quick-spec-box h4 {
+        font-size: 13px;
+    }
+
+    .details-buttons {
+        flex-direction: column;
+    }
+
+    .wishlist-btn {
+        text-align: center;
+    }
+
+    .details-section {
+        width: 92%;
+        margin: 55px auto;
+    }
+
+    .details-section h2 {
+        font-size: 26px;
+    }
+
+    .specifications-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .spec-card {
+        padding: 15px;
+    }
+
+    .spec-card p {
+        font-size: 14px;
+    }
+
+    .view-360 {
+        padding: 15px;
+    }
+
+    .view-360 img {
+        height: 220px;
+    }
+
+    .rating-summary {
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .review-card {
+        padding: 18px;
+    }
+
+    .review-header {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+}
+
+
+/* CAR DETAILS - MOBILE FOOTER */
+
+@media (max-width: 600px) {
+
+    .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 25px 12px;
+    }
+
+    /* CENTER BRAND AND NEWSLETTER */
+    .footer-brand {
+        grid-column: 1 / -1;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-brand .logo,
+    .footer-brand p {
+        text-align: center;
+    }
+
+    .newsletter {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .newsletter input,
+    .newsletter button {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* THREE FOOTER SECTIONS */
+    .footer-col:not(.footer-brand) {
+        min-width: 0;
+    }
+
+    .footer-col h4 {
+        font-size: 14px;
+    }
+
+    .footer-col a {
+        font-size: 11px;
+        line-height: 1.8;
+        overflow-wrap: anywhere;
+    }
+
+    .social-row {
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+}

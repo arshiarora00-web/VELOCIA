@@ -341,3 +341,370 @@
         }
 
     
+
+/* =====================================
+   MANAGE CARS - RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1100px) {
+    .cars-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .admin-main {
+        padding: 30px;
+    }
+}
+
+/* TABLET AND MOBILE */
+@media (max-width: 700px) {
+
+    .admin-container {
+        display: block;
+        width: 100%;
+    }
+
+    /* SIDEBAR AS TOP NAVIGATION */
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        min-height: auto;
+        padding: 18px 16px;
+        border-right: none;
+        border-bottom: 1px solid #283038;
+        overflow: visible;
+    }
+
+    .admin-logo {
+        font-size: 23px;
+        margin-bottom: 18px;
+    }
+
+    .admin-menu {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .admin-menu a {
+        font-size: 13px;
+        padding: 11px 9px;
+        text-align: center;
+    }
+
+    .back-home {
+        font-size: 13px;
+        margin-top: 14px;
+        padding: 10px;
+    }
+
+    /* MAIN CONTENT */
+    .admin-main {
+        width: 100%;
+        margin-left: 0;
+        padding: 25px 16px;
+    }
+
+    /* HEADER */
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+        margin-bottom: 25px;
+    }
+
+    .page-header h1 {
+        font-size: 27px;
+    }
+
+    .page-header p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .add-car-btn {
+        display: inline-block;
+        padding: 12px 16px;
+        font-size: 13px;
+    }
+
+    /* SEARCH */
+    .search-section {
+        padding: 14px;
+        margin-bottom: 22px;
+    }
+
+    .search-section input {
+        font-size: 13px;
+        padding: 13px;
+    }
+
+    /* CAR GRID */
+    .cars-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .admin-car-card {
+        width: 100%;
+    }
+
+    .car-image {
+        height: 210px;
+    }
+
+    .car-info {
+        padding: 17px;
+    }
+
+    .car-info h3 {
+        font-size: 19px;
+    }
+
+    .car-price {
+        font-size: 14px;
+    }
+
+    .car-actions {
+        gap: 12px;
+    }
+
+    .edit-btn,
+    .delete-btn {
+        padding: 11px;
+    }
+}
+
+/* SMALL PHONES */
+@media (max-width: 380px) {
+
+    .sidebar {
+        padding: 16px 12px;
+    }
+
+    .admin-menu a {
+        font-size: 12px;
+        padding: 10px 5px;
+    }
+
+    .admin-main {
+        padding: 22px 12px;
+    }
+
+    .car-image {
+        height: 180px;
+    }
+}
+
+/* =====================================
+   MOBILE SIDEBAR - SAME AS ADMIN DASHBOARD
+===================================== */
+
+.sidebar-checkbox {
+    display: none;
+}
+
+.sidebar-hamburger {
+    display: none;
+    position: fixed;
+    top: 18px;
+    left: 18px;
+    z-index: 1200;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    background-color: #12191f;
+    border: 1px solid #283038;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.sidebar-hamburger div {
+    width: 22px;
+    height: 2px;
+    background-color: white;
+    transition: 0.3s;
+}
+
+.sidebar-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 999;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .sidebar-hamburger {
+        display: flex;
+    }
+
+    .sidebar {
+        width: 250px;
+        height: 100vh;
+        position: fixed;
+        top: 0;
+        left: 0;
+        padding: 90px 20px 30px;
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+        z-index: 1000;
+    }
+
+    .sidebar-checkbox:checked ~ .admin-container .sidebar {
+        transform: translateX(0);
+    }
+
+    .sidebar-checkbox:checked ~ .sidebar-overlay {
+        display: block;
+    }
+
+    .sidebar-checkbox:checked ~ .sidebar-hamburger div:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    .sidebar-checkbox:checked ~ .sidebar-hamburger div:nth-child(2) {
+        opacity: 0;
+    }
+
+    .sidebar-checkbox:checked ~ .sidebar-hamburger div:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+
+    .admin-logo {
+        font-size: 26px;
+        margin-bottom: 50px;
+    }
+
+    .admin-menu a {
+        font-size: 14px;
+        padding: 14px 15px;
+    }
+
+    .back-home {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    .admin-main {
+        margin-left: 0;
+        width: 100%;
+        padding: 90px 20px 25px;
+    }
+
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .page-header h1 {
+        font-size: 30px;
+    }
+
+    .page-header p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .add-car-btn {
+        padding: 12px 18px;
+        font-size: 13px;
+    }
+
+    .cars-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .search-section {
+        padding: 15px;
+    }
+
+    .car-image {
+        height: 210px;
+    }
+
+    .car-info {
+        padding: 18px;
+    }
+}
+
+/* FINAL MOBILE SIDEBAR FIX */
+
+@media (max-width: 700px) {
+
+    .sidebar {
+        width: 250px !important;
+        height: 100vh;
+        padding: 90px 20px 30px !important;
+        position: fixed;
+        top: 0;
+        left: 0;
+        background-color: #090d10;
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+        z-index: 1000;
+        display: flex;
+        flex-direction: column;
+        overflow-y: auto;
+        box-sizing: border-box;
+    }
+
+    .admin-logo {
+        font-size: 26px !important;
+        letter-spacing: 2px;
+        margin-bottom: 50px;
+    }
+
+    .admin-logo span {
+        font-size: inherit;
+        color: #c9a227;
+    }
+
+    .admin-menu {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .admin-menu a {
+        display: block;
+        font-size: 14px !important;
+        padding: 14px 15px !important;
+        color: #b9b9b9;
+        text-align: left;
+    }
+
+    .admin-menu a:hover,
+    .admin-menu .active {
+        background-color: #c9a227;
+        color: #111;
+    }
+
+    .back-home {
+        display: block;
+        font-size: 14px !important;
+        padding: 12px !important;
+        margin-top: 30px;
+        text-align: center;
+    }
+
+    .admin-main {
+        margin-left: 0;
+        width: 100%;
+        padding: 90px 20px 25px;
+    }
+
+    .sidebar-checkbox:checked ~ .admin-container .sidebar {
+        transform: translateX(0);
+    }
+
+    .sidebar-checkbox:checked ~ .sidebar-overlay {
+        display: block;
+    }
+}
