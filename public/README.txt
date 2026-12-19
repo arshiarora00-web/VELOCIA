@@ -1,1 +1,0 @@
-Place static assets here (images, icons, etc.) if needed. Custom CSS, JS, HTML and React components are kept in src/.
