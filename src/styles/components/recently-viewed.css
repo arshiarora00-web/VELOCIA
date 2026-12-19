@@ -1,0 +1,35 @@
+/* Recently Viewed cards (used on Home, Cars and the Recently Viewed page) */
+.rv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
+.rv-card{position:relative;display:flex;flex-direction:column;border:1px solid rgba(255,255,255,.1);border-radius:12px;overflow:hidden;background:#12191f;transition:.3s}
+.rv-card:hover{transform:translateY(-6px);border-color:#c9a227}
+.rv-img{position:relative}
+.rv-img img{width:100%;height:150px;object-fit:cover;display:block}
+.rv-time{position:absolute;top:10px;left:10px;background:rgba(0,0,0,.7);color:#fff;font-size:11px;padding:3px 9px;border-radius:20px}
+.rv-body{padding:14px;display:flex;flex-direction:column;flex:1}
+.rv-brand{color:#c9a227;font-size:11px;font-weight:bold;letter-spacing:1px;margin:0 0 5px}
+.rv-body h3{font-size:16px;margin:0 0 8px;color:#fff}
+.rv-specs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.rv-chip{font-size:11px;color:#cbd5e1;border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:2px 9px}
+.rv-price{font-weight:bold;margin:0 0 10px;color:#fff;font-size:14px}
+.rv-link{color:#c9a227;font-size:13px;margin-top:auto}
+.rv-clear{display:block;margin:20px auto 0;background:none;border:1px solid #c9a227;color:#c9a227;padding:8px 18px;border-radius:6px;cursor:pointer}
+.rv-clear:hover{background:#c9a227;color:#111}
+@media(max-width:900px){.rv-grid{grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:16px}
+}
+@media(max-width:600px){.rv-grid{display:flex;overflow-x:auto;gap:14px;padding-bottom:10px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.rv-card{flex:0 0 72%;scroll-snap-align:start}
+.rv-img img{height:140px}
+.rv-clear{width:100%}
+}
+
+.rv-empty {
+  grid-column: 1 / -1;
+  color: #cbd5e1;
+  padding: 28px;
+  text-align: center;
+  border: 1px dashed #64748b;
+  border-radius: 10px;
+}
+.rv-empty a {
+  color: #c9a227;
+}

@@ -1,0 +1,208 @@
+/* =====================================
+   HOME PAGE RESPONSIVE IMPROVEMENTS
+===================================== */
+
+/* TABLET */
+@media (max-width: 900px) {
+
+    .hero {
+        padding-top: 80px;
+        padding-bottom: 100px;
+    }
+
+    .hero-content h1 {
+        font-size: 44px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .search-box {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .search-field {
+        min-width: 0;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .search-btn {
+        width: 100%;
+    }
+
+    .featured-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .brand-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+}
+
+
+/* MOBILE */
+@media (max-width: 600px) {
+
+    /* NAVBAR */
+
+
+    /* HERO */
+    .hero {
+        padding-top: 65px;
+        padding-bottom: 75px;
+        background-position: center;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+        line-height: 1.2;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+
+    /* SEARCH BOX */
+    .search-box {
+        display: flex;
+        flex-direction: column;
+        margin-top: 35px;
+    }
+
+    .search-field {
+        width: 100%;
+        padding: 13px 15px;
+        border-right: none;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .search-field select,
+    .search-field input {
+        font-size: 14px;
+    }
+
+    .search-btn {
+        width: 100%;
+        border-radius: 0;
+    }
+
+
+    /* QUOTE */
+    .quote-section {
+        padding: 45px 0;
+    }
+
+    .quote-text {
+        font-size: 23px;
+        line-height: 1.4;
+    }
+
+
+    /* SECTION HEADINGS */
+    .section {
+        padding: 55px 0;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+    }
+
+    .section-title p {
+        font-size: 13px;
+    }
+
+
+    /* LATEST LAUNCHES */
+    .card-row {
+        gap: 14px;
+    }
+
+    .car-card {
+        flex: 0 0 235px;
+    }
+
+
+    /* FEATURED CARS */
+    .featured-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .featured-title-row h3 {
+        font-size: 20px;
+    }
+
+    .spec-list {
+        gap: 15px;
+    }
+
+
+    /* POPULAR BRANDS */
+    .brand-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .brand-box {
+        padding: 16px 8px;
+        font-size: 15px;
+    }
+
+
+    /* POLL */
+    .poll-box {
+        padding: 20px 15px;
+    }
+
+    .poll-question {
+        font-size: 18px;
+    }
+
+
+    /* FOOTER */
+
+}
+
+/* FEATURED CARS - MOBILE HORIZONTAL SCROLL */
+
+@media (max-width: 600px) {
+
+    .featured-grid {
+        display: flex;
+        overflow-x: auto;
+        gap: 16px;
+        padding-bottom: 15px;
+        scroll-snap-type: x mandatory;
+    }
+
+    .featured-grid > * {
+        flex: 0 0 85%;
+        scroll-snap-align: start;
+    }
+
+}
+
+
+/* COMPACT MOBILE FOOTER */
+
+/* MOBILE FOOTER LAYOUT */
+
+@media (max-width: 600px) {
+
+    /* VELOCIA AND EMAIL SECTION */
+
+    /* THREE FOOTER SECTIONS */
+
+}
+
+
+/* CENTER FOOTER BRAND AND NEWSLETTER */
